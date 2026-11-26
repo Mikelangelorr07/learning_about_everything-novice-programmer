@@ -54,7 +54,7 @@ es_alphanumerico = variable2.isalpha()
 
 print(es_alphanumerico)
 
-#buscar cadena en otra cadena - devuelve la cantidad de veces que coincida
+#buscar cadena en otra cadena - devuelve la cantidad de veces que coincida con lo que buscamos
 
 contar_coincidencia = variable2.count("a")
 
@@ -67,3 +67,22 @@ contar_caracteres = len(variable2)
 print (contar_caracteres)
 
 #veificamos si una cadena empieza con otra cadena dada, si es asi, devuelve true
+
+empieza_con = variable2.startswith("Q")
+print(empieza_con)
+
+#veificamos si una cadena termina con otra cadena dada, si es asi, devuelve true
+
+termina_con = variable2.endswith("a")
+print(termina_con)
+
+
+#si el valor 1 se encuentra en la cadena original, remplaza el valor 1 de la misma por el valor 2
+
+cadena_nueva = variable2.replace("Calabaziña","Calabacita")
+
+print(cadena_nueva)
+
+#separar cadenas con la cadena que le pasemos
+cadena_separada = variable2.split(" ")
+print(cadena_separada)
